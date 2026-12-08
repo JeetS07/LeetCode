@@ -24,3 +24,6 @@ public:
         return ans;
     }
 };
+
+// Prefix/Suffix Sum
+// O(n) O(n)
